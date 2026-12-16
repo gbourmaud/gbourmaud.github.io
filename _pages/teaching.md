@@ -27,7 +27,7 @@ TP interpolation vues : [**Lien**](...)
 TP SGM "Semi-Global Matching" : [**Préparation du TP**](...)**,** [**Lien code**](...)  
 
   
-Projet TSI - TIMG2 - Reconstruction 3D :  [**Lien sujet**](https://gbourmaud.github.io/files/vision/projet/sujet_2025_2026.pdf)
+Projet TSI - TIMG2 - Reconstruction 3D :  [**Lien sujet**](https://gbourmaud.github.io/files/vision/projet/sujet_2026_2027.pdf)
 
 
 ## TP/TD/Projets -- Apprentissage profond (Deep Learning)
