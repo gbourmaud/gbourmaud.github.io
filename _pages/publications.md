@@ -8,20 +8,20 @@ author_profile: true
 For the full list of publications, please visit my [Google Scholar profile](http://scholar.google.fr/citations?user=d4v2IYMAAAAJ&hl=fr).
 
 
-> **From Visibility to Geometry: Efficient Training for Feed-Forward 3D Reconstruction**  
->T. Loiseau, D. Nordström, F. Kahl, V. Lepetit and **G. Bourmaud**, Submitted at ICLR 2027  
+> **Structure-from-Motion Had It Right: Efficient Training for Feed-Forward 3D Reconstruction**  
+>T. Loiseau, D. Nordström, F. Kahl, V. Lepetit and **G. Bourmaud**, Submitted at CVPR 2027  
 > [**[paper+supp.mat\]**](soon) [**[website\]**](soon) 
 
 
 
 > **Emergent Multi-View Geometry Through Self-Distillation**  
->D. Nordström, T. Loiseau, V. Lepetit, M. Felsberg, **G. Bourmaud**, F. Kahl, Submitted at ICLR 2027  
+>D. Nordström, T. Loiseau, V. Lepetit, M. Felsberg, **G. Bourmaud**, F. Kahl, ICLR, 2027  
 > [**[paper+supp.mat\]**](https://arxiv.org/abs/2609.39227) [**[website\]**](https://www.davnords.com/poincar3) 
 
 
 
 > **Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling**  
->L. Moroy, J-F. Giovannelli, Y. Altmann, S. McLaughlin, F. Champagnat and **G. Bourmaud**, Submitted at ICLR 2027  
+>L. Moroy, J-F. Giovannelli, Y. Altmann, S. McLaughlin, F. Champagnat and **G. Bourmaud**, ICLR, 2027  
 > [**[paper+supp.mat\]**](https://arxiv.org/abs/2610.03503)
 
 
